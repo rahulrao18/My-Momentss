@@ -6,10 +6,12 @@ import Footer from './components/Footer'
 export default function App() {
   return (
     <>
-      <div id="background"></div>
+      <div id="background" />
       <Header />
-      <Intro />
-      <Gallery />
+      <main>
+        <Intro />
+        <Gallery />
+      </main>
       <Footer />
     </>
   )

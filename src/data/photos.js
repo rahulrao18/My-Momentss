@@ -1,38 +1,35 @@
-const img = (name, extra = {}) => ({ src: `/images/${name}`, ...extra })
-
-// Each group maps to one row of the gallery (and its CSS class).
-export const photoGroups = [
-  {
-    className: 'photocontainer',
-    photos: [
-      img('amlidih-talab-blue.jpg'),
-      img('Amlidih_Talab_garden.jpg'),
-      img('bel-pedd-sunset.jpg'),
-      img('bel_ka_pedd.jpg'),
-    ],
-  },
-  {
-    className: 'photocontainer1',
-    photos: [
-      img('Caterpillar.jpeg'),
-      img('caterpillar2.jpeg'),
-      img('phool-ki-kali-water-droplets.jpeg'),
-    ],
-  },
-  {
-    className: 'photocontainer2',
-    photos: [
-      img('Miniatur_storne_structure_2.jpeg'),
-      img('marine-drive-at-night-.jpeg'),
-      img('Miniature-stone_struecture.jpeg'),
-      img('miniature_bike.jpeg'),
-    ],
-  },
-  {
-    className: 'photocontainer3',
-    photos: [
-      img('Nagpur-masjid.jpg', { landscape: true }),
-      img('view-from-my-college.jpg', { landscape: true }),
-    ],
-  },
+// Add new photos: drop the file in public/images/ and add its filename here.
+const files = [
+  'amlidih-talab-blue.jpg',
+  'Amlidih_Talab_garden.jpg',
+  'bel-pedd-sunset.jpg',
+  'bel_ka_pedd.jpg',
+  'Caterpillar.jpeg',
+  'caterpillar2.jpeg',
+  'phool-ki-kali-water-droplets.jpeg',
+  'Miniatur_storne_structure_2.jpeg',
+  'marine-drive-at-night-.jpeg',
+  'Miniature-stone_struecture.jpeg',
+  'miniature_bike.jpeg',
+  'Nagpur-masjid.jpg',
+  'view-from-my-college.jpg',
+  'sunset-on-a-train.jpg',
+  'Sunset_on_rooftop.jpeg',
+  'Ducks_in_amlidh_talab.jpg',
+  'rain-drops-at-night.jpg',
+  'raindropsintalab.jpg',
+  'Rain_drops_in_talab.jpg',
+  'water_droplets_in_Amlidih_talab.jpg',
+  'waterdroplets_in_leaves.jpg',
+  'tree_roots.jpg',
+  'khet.jpeg',
+  'sabji Mandi.jpeg',
+  'Stone_miniature.jpg',
+  'college-corridoor.jpeg',
+  'wall-with-walllights.jpeg',
 ]
+
+export const photos = files.map((name) => ({
+  src: `/images/${encodeURIComponent(name)}`,
+  alt: name.replace(/\.[^.]+$/, '').replace(/[-_]+/g, ' ').trim(),
+}))
