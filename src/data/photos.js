@@ -30,7 +30,7 @@ const list = [
 ]
 
 export const photos = list.map(([file, title], i) => ({
-  src: `/images/${encodeURIComponent(file)}`,
+  src: `${import.meta.env.BASE_URL}images/${encodeURIComponent(file)}`,
   title,
   id: String(i + 1).padStart(2, '0'),
 }))

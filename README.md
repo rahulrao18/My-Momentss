@@ -27,3 +27,9 @@ npm run preview   # preview the build
 ## Adding a photo
 
 Drop the file in `public/images/` and add an entry to a group in `src/data/photos.js`.
+
+## Deploy (GitHub Pages)
+
+`.github/workflows/deploy.yml` builds and deploys on every push to `main`.
+One-time setup: GitHub repo → Settings → Pages → Source: **GitHub Actions**.
+The site will be at `https://<username>.github.io/<repo-name>/`.

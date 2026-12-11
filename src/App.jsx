@@ -10,7 +10,7 @@ export default function App() {
         className="fixed inset-0 -z-10 scale-105 animate-bgdrift bg-cover bg-center bg-no-repeat"
         style={{
           backgroundImage:
-            'linear-gradient(180deg, rgba(11,10,20,0.55), rgba(11,10,20,0.92)), url(/images/IMG_20210204_173523-01-01-01.jpeg)',
+            'linear-gradient(180deg, rgba(11,10,20,0.55), rgba(11,10,20,0.92)), url(' + import.meta.env.BASE_URL + 'images/IMG_20210204_173523-01-01-01.jpeg)',
         }}
       />
       <Header />
