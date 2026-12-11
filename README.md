@@ -1,21 +1,29 @@
 # My Moments
 
-A static photography portfolio page showcasing my own photos.
+A photography portfolio page built with React + Vite.
 
 ## Structure
 
 ```
-index.html        Main page
-style.css         Styles (responsive, mobile breakpoint at 500px)
-Assets/images/    Photos
+index.html              Vite entry
+src/
+  main.jsx              React bootstrap
+  App.jsx               Page layout
+  index.css             Styles (mobile breakpoint at 500px)
+  components/           Header, Intro, Gallery, Footer
+  data/photos.js        Gallery photo list (add new photos here)
+public/images/          Photos (served at /images/...)
 ```
 
 ## Run locally
 
-No build step. Either open `index.html` in a browser, or serve it:
-
 ```bash
-npm start        # serves at http://localhost:3000
+npm install
+npm run dev       # http://localhost:5173
+npm run build     # production build in dist/
+npm run preview   # preview the build
 ```
 
-Or use the VS Code "Live Server" extension.
+## Adding a photo
+
+Drop the file in `public/images/` and add an entry to a group in `src/data/photos.js`.
