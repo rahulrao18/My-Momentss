@@ -1,5 +1,5 @@
 body{
-background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(3, 3, 3, 0.5)), url(./Assets/imgaes/IMG_20210204_173523-01-01-01.jpeg);
+background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(3, 3, 3, 0.5)), url(./Assets/images/IMG_20210204_173523-01-01-01.jpeg);
 width: 100%;
 height: 100vh;
 background-position: center;
@@ -38,7 +38,7 @@ h2{
     margin-left: auto;
     margin-right: auto;
     margin-top: 2%;
-    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.775),rgba(255, 255, 255, 0.016)),  url(./Assets/imgaes/IMG_20210204_173523-01-01-01.jpeg);
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.775),rgba(255, 255, 255, 0.016)),  url(./Assets/images/IMG_20210204_173523-01-01-01.jpeg);
     background-position: center;
     background-size: cover;
     height: 50vh;

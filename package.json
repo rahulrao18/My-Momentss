@@ -1,0 +1,11 @@
+{
+  "name": "my-moments",
+  "version": "1.0.0",
+  "description": "A static photography portfolio page.",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . -l 3000"
+  },
+  "author": "Rahul Rao",
+  "license": "UNLICENSED"
+}
