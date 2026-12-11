@@ -1,15 +1,16 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
-// Adds the "visible" class once the element scrolls into view.
+// Returns [ref, visible]; visible flips to true once the element scrolls into view.
 export function useReveal() {
   const ref = useRef(null)
+  const [visible, setVisible] = useState(false)
   useEffect(() => {
     const el = ref.current
     if (!el) return
     const io = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          el.classList.add('visible')
+          setVisible(true)
           io.disconnect()
         }
       },
@@ -18,5 +19,5 @@ export function useReveal() {
     io.observe(el)
     return () => io.disconnect()
   }, [])
-  return ref
+  return [ref, visible]
 }

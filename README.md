@@ -1,6 +1,6 @@
 # My Moments
 
-A photography portfolio page built with React + Vite.
+A photography portfolio page built with React, Vite and Tailwind CSS.
 
 ## Structure
 
@@ -9,7 +9,7 @@ index.html              Vite entry
 src/
   main.jsx              React bootstrap
   App.jsx               Page layout
-  index.css             Styles (mobile breakpoint at 500px)
+  index.css             Tailwind CSS v4 theme + base styles
   components/           Header, Intro, Gallery, Footer
   data/photos.js        Gallery photo list (add new photos here)
 public/images/          Photos (served at /images/...)
