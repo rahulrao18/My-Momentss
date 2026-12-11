@@ -12,7 +12,9 @@ src/
   index.css             Tailwind CSS v4 theme + base styles
   components/           Header, Intro, Gallery, Footer
   data/photos.js        Gallery photo list (add new photos here)
-public/images/          Photos (served at /images/...)
+originals/              Full-size source photos (not deployed)
+public/images/          Optimised webp copies (generated, committed)
+scripts/                optimize-images.mjs
 ```
 
 ## Run locally
@@ -26,7 +28,7 @@ npm run preview   # preview the build
 
 ## Adding a photo
 
-Drop the file in `public/images/` and add an entry to a group in `src/data/photos.js`.
+Put the original in `originals/`, run `npm run images`, then add a line in `src/data/photos.js`.
 
 ## Deploy (GitHub Pages)
 

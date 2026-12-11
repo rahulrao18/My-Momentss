@@ -35,9 +35,10 @@ function Tile({ photo, index, span, shown, onOpen }) {
       }`}
     >
       <img
-        src={photo.src}
+        src={photo.thumb}
         alt={photo.title}
         loading="lazy"
+        decoding="async"
         className="absolute -inset-[18px] h-[calc(100%+36px)] w-[calc(100%+36px)] max-w-none object-cover saturate-90 transition-[transform,filter] duration-700 ease-out-expo [transform:translate(var(--px,0),var(--py,0))_scale(1.02)] group-hover:saturate-115 group-hover:[transform:translate(var(--px,0),var(--py,0))_scale(1.12)]"
       />
       <span className="absolute inset-0 bg-linear-to-t from-[rgba(8,6,18,0.85)] to-transparent to-55% opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100" />

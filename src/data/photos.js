@@ -1,4 +1,4 @@
-// Add a photo: drop the file in public/images/ and add a line here.
+// Add a photo: drop the original in /originals, run `npm run images`, add a line here.
 const list = [
   ['amlidih-talab-blue.jpg', 'Blue Hour at the Talab'],
   ['Amlidih_Talab_garden.jpg', 'Garden by the Talab'],
@@ -27,10 +27,15 @@ const list = [
   ['Stone_miniature.jpg', 'Stone Miniature'],
   ['college-corridoor.jpeg', 'College Corridor'],
   ['wall-with-walllights.jpeg', 'Wall Lights'],
+  ['IMG_20210204_173523-01-01-01.jpeg', 'Golden Hour'],
 ]
 
+const base = import.meta.env.BASE_URL
+const slug = (file) => encodeURIComponent(file.replace(/\.[^.]+$/, ''))
+
 export const photos = list.map(([file, title], i) => ({
-  src: `${import.meta.env.BASE_URL}images/${encodeURIComponent(file)}`,
+  thumb: `${base}images/thumb/${slug(file)}.webp`, // grid (small)
+  src: `${base}images/full/${slug(file)}.webp`, // lightbox (large)
   title,
   id: String(i + 1).padStart(2, '0'),
 }))
